@@ -1,4 +1,5 @@
 📌 **Markov Chain Text Generator (Bigram Model)**
+
 🚀 **Project Overview**
 
 This project implements a Bigram-based Markov Chain Text Generator using Python.
@@ -49,10 +50,12 @@ Move the window forward.
 Repeat for desired length.
 
 📝 **Sample Output**
+
 Generated Text:
 i love artificial intelligence and machine learning is powerful
 
 📌 **Future Improvements**
+
 Implement trigram model
 
 Add weighted probability selection
